@@ -1,0 +1,73 @@
+version: 1
+
+# Converted from Zenodo record 15126506 (https://zenodo.org/records/15126506).
+project:
+  id: isp-sanaaee-2025-gnn-lstm-working-memory
+  title: "Parallel GNN-LSTM Model Predicting Working Memory Involvement during Language and Emotion Processing"
+  doi: 10.5281/zenodo.15126506
+  date: 2025-04-02
+  authors:
+  - name:
+      given: "Saameh"
+      family: "Sanaaee"
+    orcid: 0000-0002-8858-9117
+    affiliations:
+    - "Neuromatch Academy, Neuromatch, Inc."
+    # roles: from the CRediT sheet
+  - name:
+      given: "Baitong"
+      family: "Mu"
+    orcid: 0009-0008-9040-3108
+    affiliations:
+    - "Department of Psychology, University of Edinburgh, Edinburgh, Scotland, UK"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Carmen Kin-Man"
+      family: "Tang"
+    orcid: 0009-0005-2491-4987
+    affiliations:
+    - "Department of Linguistics, University of Maryland, College Park, Maryland, USA"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Zeb Robert George"
+      family: "Caslick-Waller"
+    affiliations:
+    - "Neuromatch Academy, Neuromatch, Inc."
+    # roles: from the CRediT sheet
+  - name:
+      given: "Wendi"
+      family: "Li"
+    orcid: 0009-0009-0796-1123
+    affiliations:
+    - "Chengdu University of Technology, Chengdu, Sichuan, China"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Tony"
+      family: "Gao"
+    orcid: 0009-0009-3407-1097
+    affiliations:
+    - "Department of Neuroscience, Vanderbilt University, Nashville, USA"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Raúl"
+      family: "Rodriguez Cruces"
+    orcid: 0000-0002-2917-1212
+    affiliations:
+    - "Montreal Neurological Institute, McGill University, Montreal, Québec, Canada"
+    # roles: from the CRediT sheet
+  # keywords: none on the record; take them from the manuscript
+  github: https://github.com/impact-scholars/sanaaee-2025-gnn-lstm-working-memory
+  bibliography:
+  - bib.bib
+  toc:
+  - file: index.md
+  downloads:
+  - title: Seminar Presentation
+    url: https://youtu.be/F5_z5fJTgNs?feature=shared
+  - file: "ISP2025-PredictingWorkingMemory-Code.zip"
+    title: Code
+  options:
+    youtube: https://youtu.be/F5_z5fJTgNs?feature=shared
+    oaktree-sapling:
+      version: v0.4.0-dev.12
+      edition: isp-micropublication-2024
