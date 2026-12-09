@@ -1,33 +1,86 @@
 version: 1
 
-# Your paper's metadata. Fill in the form below; do not add `extends:`.
-# https://scholar.nexus/oaktree-sapling/start/paper
+# Converted from Zenodo record 15126506 (https://zenodo.org/records/15126506): manuscript PDF,
+# supplementary PDF, public summary, CRediT sheet, figure and code.
 project:
-  # An id unique in the journal.
-  # https://scholar.nexus/oaktree-sapling/reference/files#id-pattern
-  id: CHANGE-ME-template-placeholder
-  title: CHANGE-ME (your paper title)
+  id: isp-sanaaee-2025-gnn-lstm-working-memory
+  title: "Parallel GNN-LSTM Model Predicting Working Memory Involvement during Language and Emotion Processing"
+  doi: 10.5281/zenodo.15126506
+  date: 2025-04-02
+  authors:
+  - name: Saameh Sanaaee
+    orcid: 0000-0002-8858-9117
+    email: saamehsanaaee@gmail.com
+    corresponding: true
+    equal_contributor: true
+    affiliations:
+    - Neuromatch Academy, Neuromatch, Inc.
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Project administration, Software, Visualization, Writing - original draft, Writing - review & editing]
+  - name: Baitong Mu
+    orcid: 0009-0008-9040-3108
+    email: mubaitongbarbara@gmail.com
+    corresponding: true
+    equal_contributor: true
+    affiliations:
+    - Neuromatch Academy, Neuromatch, Inc.
+    - Department of Psychology, University of Edinburgh, United Kingdom
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Project administration, Software, Visualization, Writing - original draft, Writing - review & editing]
+  - name: Carmen Kin-Man Tang
+    orcid: 0009-0005-2491-4987
+    affiliations:
+    - Neuromatch Academy, Neuromatch, Inc.
+    - Department of Linguistics, University of Maryland, College Park, Maryland, USA
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Project administration, Software, Visualization, Writing - original draft, Writing - review & editing]
+  - name: Zeb Caslick-Waller
+    affiliations:
+    - Neuromatch Academy, Neuromatch, Inc.
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Project administration, Software, Visualization, Writing - original draft, Writing - review & editing]
+  - name: Wendi Li
+    orcid: 0009-0009-0796-1123
+    affiliations:
+    - Neuromatch Academy, Neuromatch, Inc.
+    - Chengdu University of Technology, Chengdu, Sichuan, China
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Project administration, Software, Visualization, Writing - original draft, Writing - review & editing]
+  - name: Tony Gao
+    orcid: 0009-0009-3407-1097
+    affiliations:
+    - Neuromatch Academy, Neuromatch, Inc.
+    - Department of Neuroscience, Vanderbilt University, Nashville, USA
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Project administration, Software, Visualization, Writing - original draft, Writing - review & editing]
+  - name:
+      given: Raúl
+      family: Rodriguez Cruces
+      literal: Raúl Rodriguez Cruces
+    orcid: 0000-0002-2917-1212
+    affiliations:
+    - Neuromatch Academy, Neuromatch, Inc.
+    - Montreal Neurological Institute, McGill University, Montreal, Québec, Canada
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Project administration, Resources, Software, Supervision, Visualization, Writing - original draft, Writing - review & editing]
+  keywords:
+  - task-based fMRI
+  - Multilayer Perceptron (MLP)
+  - Task Demand Prediction
+  - Neural Networks
   github: https://github.com/impact-scholars/sanaaee-2025-gnn-lstm-working-memory
-  # Author fields: https://mystmd.org/guide/frontmatter#frontmatter-authors
-  # authors:
-  #   - name:
-  #       given: Ada
-  #       family: Lovelace
-  #     orcid: 0000-0000-0000-0000
-  #     affiliations:
-  #       - Your Institution
-  #     email: you@example.org
-  #     corresponding: true
-  #     roles:
-  #       - conceptualization
-  #       - writing - original draft
-  # keywords:
-  #   - keyword one
-  #   - keyword two
-  # thumbnails/thumbnail.png is the picture on the journal's paper list; replace the grey one.
   bibliography:
-    - bib.bib
+  - bib.bib
+  toc:
+  - file: index.md
+  - file: supplementary.md
+  exports:
+  - format: typst
+    id: typst-pdf
+    articles:
+    - file: index.md
+      title:
+    - file: supplementary.md
+      title:
+  downloads:
+  - title: Seminar Presentation
+    url: https://youtu.be/F5_z5fJTgNs?feature=shared
+  - file: "ISP2025-PredictingWorkingMemory-Code.zip"
+    title: Code
   options:
-    # Written by `oak bootstrap`: the edition this paper belongs to.
+    youtube: https://youtu.be/F5_z5fJTgNs?feature=shared
     oaktree-sapling:
       edition: isp-micropublication-2024
