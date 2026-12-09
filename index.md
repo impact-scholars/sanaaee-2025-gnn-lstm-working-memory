@@ -14,6 +14,10 @@ acknowledgements: |
   In addition, we thank Neuromatch Academy (NMA) and the Open Science Framework (OSF) for providing the HCP 100-subject data subset used in this project. Finally, we are incredibly grateful to Linzan Liu and Matin Yousefabadi for their invaluable support, mentorship, and advice during the NMA CN course in summer 2024.
 ---
 
+:::{important} Reconstructed paper
+This is a reconstruction of a paper originally published on Zenodo. It was converted to this platform without the authors' direct input, and its layout differs from the original. The version of record is at <https://zenodo.org/records/15126506>.
+:::
+
 # Introduction
 
 Working memory (WM) is a critical cognitive system responsible for the active and flexible maintenance and manipulation of task-relevant information, essential for guiding complex, goal-directed behaviours [@baddeley2003; @cowan2010; @eriksson2015; @stokes2015]. As a key component of cognitive control, WM underpins a wide range of high-level cognitive functions [@baddeley2012; @miller2001; @whitehead2019]. Despite extensive research, its neural architecture remains debated. The cognitive perspective conceptualizes WM as a multi-component model, highlighting a centralized architecture [@baddeley2020], comprising four distinct, functionally specialized subsystems: the phonological loop, visuospatial sketchpad, central executive, and episodic buffer, managing and processing information inputs [@baddeley1974; @baddeley2000]. Within this framework, cognitive control and resource allocation are attributed to the central executive, which coordinates the other three subsystems. Neuroimaging findings support this model, implicating the PFC in executive control, the parietal cortex in storing and retrieving specialized information, and the occipital cortex in maintaining visual information [@baddeley2003].
